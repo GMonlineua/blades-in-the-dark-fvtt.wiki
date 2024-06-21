@@ -23,6 +23,7 @@
 
 ### Faction
 
+* Clocks (as goals)
 * Factions (enemies and allies)
 * NPCs
 * Contacts
