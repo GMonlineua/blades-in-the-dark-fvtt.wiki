@@ -1,9 +1,5 @@
 # Data Structure
 
-NPCs and contacts are the same thing. Contacts for players (they can create and edit contacts in the Scoundrel sheet) and simple NPC in factions (or for GMs who don't need tokens, etc). NPCs for GMs, allow the use of tokens and give a bit more detail.
-
-Tool - item in scoundrel's inventory. 
-
 ## Actors
 
 ### Scoundrel
@@ -34,6 +30,8 @@ Tool - item in scoundrel's inventory.
 
 ### NPC
 
+Detailed version of contacts. Allows the use of tokens
+
 * Faction (only one parent faction)
 
 ### Clock
@@ -42,11 +40,15 @@ Tool - item in scoundrel's inventory.
 
 ### Playbook
 
+It is used as a container for other items. When player and it for Scoundrel items are automatically created in the actor.
+
 * Scoundrel Abilities
 * Contacts
 * Tools
 
 ### Crew Type
+
+As Playbook, but for Crews.
 
 * Crew Abilities
 * Claims
@@ -63,14 +65,22 @@ Tool - item in scoundrel's inventory.
 
 ### Claim
 
+Item on the claim map, can also be added to the faction's turf
+
 ### Cohort
+
+Special type for Crew's cohorts. Uses attributes specific to them. The fields to fill in vary depending on the type: gang or specialist.
 
 ### Contact
 
-* Link to NPC?
+A simpler version of the NPC, made as an item for easy addition to the sheet and editing by players. For example the world can contain a large number of contacts (including in playbooks), but only a few NPCs
 
 ### Tool
 
+Item in scoundrel's inventory.
+
 ### Upgrade
+
+Crew upgrades
 
 * Effects
