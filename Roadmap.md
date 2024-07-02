@@ -1,19 +1,24 @@
 # Version 0.4
 
-- Clocks
-- Drives and Belives in Scoundrel sheet
-- Checkbox for item with 0 load
-- Update NPC sheet (Alias)
-- Update Faction sheet (ux)
-- Migrate from template.json to DataModels
-- Change {{select}} to {{selectOptions}} because of {{select}} end of life
-- Rewrite roll function for better use default options
+* Drives and Belives in Scoundrel sheet
+* Checkbox for items with 0 load
+* Update NPC sheet (Alias)
+* Update Faction sheet (ux)
+* Migrate from template.json to DataModels
+* Remove contacts and add links to npc actors in sheets
+* Change actions' value logic
+* Change {{select}} to {{selectOptions}} because of {{select}} end of life
+* Rewrite roll function for better use default options
 
 # Version 0.5
 
-- Claims
-- Rolls update (long-term projects, summary, traumas)
+* Clocks
+* Links to actors (factions, scoundrels, crews, clocks)
 
 # Version 0.6
 
-- Relationships betwean factions
+* Rolls update (long-term projects, summary, traumas)
+
+# Version 0.7
+
+* Claims map
