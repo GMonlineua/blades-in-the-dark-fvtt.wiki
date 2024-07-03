@@ -6,8 +6,6 @@ First official version
 
 ## Beta Version 0.2
 
-#### Minor updates and fixes
-
 * Rollable tier (crew)
 * Cohorts as item in crew sheet and crew type
 * Contacts coma in crew sheet
@@ -31,8 +29,6 @@ First official version
 * Claims as link in crew type sheet
 
 ## Beta Version 0.3
-
-#### Minor updates and fixes
 
 * Update contacts
 * Description length
@@ -61,18 +57,18 @@ First official version
 
 * Checkbox for each value. If you mark it value will be visible for players with limited access to this sheet.
 
-# Version 0.4
+## Beta Version 0.4
 
 * Change {{select}} to {{selectOptions}} because of {{select}} end of life
 * Add alias (aka) for NPC sheet
 * Update faction sheet for better user experience
 * Add Assassins' claims to compendium
 
-### Documentation
+#### Documentation
 
 Create wiki with changelog, roadmap and data structure
 
-## Data Models and Data Structure
+### Data Models and Data Structure
 
 * Remove contacts (item type)
 * Links to NPC in Scoundrels, Crews and Factions sheet
@@ -81,13 +77,13 @@ Create wiki with changelog, roadmap and data structure
 * Crew Type can contain links to cohorts
 * Change actions and attributes logic
 
-## Update rolls
+### Update rolls
 
 * Rewrite roll function for better use default options
 * Fix suffer trauma for actors who don't have stress (for example npc)
 * Automatic addition of experience to an attribute during a desperate roll
 
-## Scoundrel sheet
+### Scoundrel sheet
 
 * Drives and Belives in Scoundrel sheet
 * Update template
