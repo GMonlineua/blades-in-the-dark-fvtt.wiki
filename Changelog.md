@@ -17,13 +17,13 @@ First official version
 * Show in chat portraits, not tokens
 * Fix number of xp and stress boxes
 
-#### Rolls
+### Rolls
 
 * Fix gather information roll logic
 * Add effect to fortune and action roll
 * Auto add stress after pushing
 
-#### Claims
+### Claims
 
 * Claims as item in crew sheet
 * Claims as link in crew type sheet
