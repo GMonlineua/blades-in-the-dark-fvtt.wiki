@@ -66,6 +66,7 @@ First official version
 * Change {{select}} to {{selectOptions}} because of {{select}} end of life
 * Add alias (aka) for NPC sheet
 * Update faction sheet for better user experience
+* Add Assassins' claims to compendium
 
 ### Documentation
 
