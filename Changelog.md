@@ -60,3 +60,34 @@ First official version
 #### Limited sheet
 
 * Checkbox for each value. If you mark it value will be visible for players with limited access to this sheet.
+
+# Version 0.4
+
+* Change {{select}} to {{selectOptions}} because of {{select}} end of life
+* Add alias (aka) for NPC sheet
+* Update faction sheet for better user experience
+
+### Documentation
+
+Create wiki with changelog, roadmap and data structure
+
+## Data Models and Data Structure
+
+* Remove contacts (item type)
+* Links to NPC in Scoundrels, Crews and Factions sheet
+* All actors and items describe in data models instead of template json
+* Update sheets for working with data models
+* Crew Type can contain links to cohorts
+* Change actions and attributes logic
+
+## Update rolls
+
+* Rewrite roll function for better use default options
+* Fix suffer trauma for actors who don't have stress (for example npc)
+* Automatic addition of experience to an attribute during a desperate roll
+
+## Scoundrel sheet
+
+* Drives and Belives in Scoundrel sheet
+* Update template
+* Checkbox for items with 0 load
