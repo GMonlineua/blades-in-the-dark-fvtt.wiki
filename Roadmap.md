@@ -1,7 +1,22 @@
 # Version 0.5
 
-* Clocks
-* Links to actors (factions, scoundrels, crews, clocks)
+* Get needed info from uuid instead of copy it from container (for example when add Playbook to Scoundrel)
+* Check if user have editing permission when adding links
+* Resolve links to actors in compendium
+
+## Clocks
+
+* Create actor data model
+* Create sheet template
+* Change image depends on clock progress
+* Link token to image
+
+## Links to actors
+
+* **Scoundrel**: parent Crew
+* **Crew:** Scoundrels as members, Factions as enemies and allies, Clocks as long-term projects
+* **Faction:** Factions as enemies and allies, Clocks as long-term projects
+* **NPC:** parent Faction
 
 # Version 0.6
 
