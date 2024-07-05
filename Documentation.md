@@ -14,6 +14,7 @@
 
 * Scoundrels
 * Factions (enemies and allies)
+* Clocks (long-term projects)
 * Crew Type (only one)
 * Crew Abilities
 * Claims
