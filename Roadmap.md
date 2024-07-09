@@ -3,6 +3,7 @@
 * Get needed info from uuid instead of copy it from container (for example when add Playbook to Scoundrel)
 * Check if user have editing permission when adding links
 * Resolve links to actors in compendium
+* Fix name of new items
 
 ## Clocks
 
