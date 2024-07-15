@@ -4,6 +4,9 @@
 * Check if user have editing permission when adding links
 * Resolve links to actors in compendium
 * Fix name of new items
+* Get dice when roll tier
+* Special and common upgrades
+* Fix hold
 
 ## Clocks
 
@@ -19,13 +22,23 @@
 * **Faction:** Factions as enemies and allies, Clocks as long-term projects
 * **NPC:** parent Faction
 
+## Cohorts
+
+* Update ui/ux
+* Roll dice
+
 # Version 0.6
 
-* Rolls update (long-term projects, summary, traumas)
-
-# Version 0.7
-
 * Claims map
+
+# Future versions
+
+* Rolls update (long-term projects, summary, traumas)
+* Prison claims map
+* Synchronize faction statuses
+* Effects (abilities and upgrades)
+
+***
 
 # Kem notes
 
