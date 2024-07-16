@@ -88,3 +88,31 @@ Create wiki with changelog, roadmap and data structure
 * Drives and Belives in Scoundrel sheet
 * Update template
 * Checkbox for items with 0 load
+
+## Beta Version 0.5
+
+* Get needed info from uuid instead of copy it from container (for example when add Playbook to Scoundrel)
+* Check if user have editing permission when adding links
+* Resolve links to actors in compendium
+* Fix name of new items
+* Get dice when roll tier or cohort
+* Special and common upgrades
+* Fix hold
+
+## Clocks
+
+* Create actor data model
+* Create sheet template
+* Change image depends on clock progress
+* Link token to image
+
+## Links to actors
+
+* Updated the function of adding links to actors
+* **Crew:** Scoundrels as members, Factions as enemies and allies, Clocks as long-term projects
+* **Faction:** Factions as enemies and allies, Clocks as long-term projects
+
+## Cohorts
+
+* Update ui/ux
+* Roll dice
