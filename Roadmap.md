@@ -1,6 +1,18 @@
 # Version 0.6
 
-* Claims map
+* Change push yourself for effect to "push for effect"
+* Ability to roll vice without actor
+* Show tier in factions list
+* Auto scale text area height in faction sheet
+* Remove text from header button in clock sheet
+* Get info for linked actors when open sheets
+* Goals clocks in faction and crew sheet
+
+## Claims map
+
+* Claims map in Crew Type
+* Claims map in Crew sheet
+* Claims add, move, delete, replace
 
 # Future versions
 
