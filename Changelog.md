@@ -99,20 +99,37 @@ Create wiki with changelog, roadmap and data structure
 * Special and common upgrades
 * Fix hold
 
-## Clocks
+### Clocks
 
 * Create actor data model
 * Create sheet template
 * Change image depends on clock progress
 * Link token to image
 
-## Links to actors
+### Links to actors
 
 * Updated the function of adding links to actors
 * **Crew:** Scoundrels as members, Factions as enemies and allies, Clocks as long-term projects
 * **Faction:** Factions as enemies and allies, Clocks as long-term projects
 
-## Cohorts
+### Cohorts
 
 * Update ui/ux
 * Roll dice
+
+## Beta Version 0.6
+
+* Change push yourself for effect to "push for effect"
+* Ability to roll vice without actor
+* Show tier in factions list
+* Auto scale text area height in faction sheet
+* Remove text from header button in clock sheet
+* Get info for linked actors when open sheets
+* Goals clocks in faction and crew sheet
+* Add Ukrainian translation
+
+### Claims map
+
+* Claims map in Crew Type
+* Claims map in Crew sheet
+* Claims add, move, delete, replace
