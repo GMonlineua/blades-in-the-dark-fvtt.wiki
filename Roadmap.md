@@ -7,7 +7,6 @@
 # Future versions
 
 * Rolls update (long-term projects, summary, traumas)
-* Prison claims map
 * Synchronize faction statuses
 * Effects (abilities and upgrades)
 
