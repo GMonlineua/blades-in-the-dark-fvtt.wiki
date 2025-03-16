@@ -1,25 +1,14 @@
-# Version 0.7
+# Version 0.8
 
-* View in with ukrainian translation
-* Prison claims map
-* Update ui crew sheet
+* Add factions to compendium
+* Fix Ukrainian translation
+* Update lang file logic
+* Add button for create claim in crew sheet
+* Don't show function for editing when document (actor or item) in locked compendium
+* Don't show arrows in claim map when editing isn't allowed
 
 # Future versions
 
 * Rolls update (long-term projects, summary, traumas)
 * Synchronize faction statuses
 * Effects (abilities and upgrades)
-
-***
-
-# Kem notes
-
-1. Аркуш фракцій - зробити з 0 норм вигляд.
-
-2.  Аркуш ватаги
-	1. Когорти - кидок при натисканні, перенести армор до харму, зробити типи (по іншому інтерфейс + другий тип)
-	2. Клейми тюрячки
-	3. Фракції в середині аркуша (дивись фігму)
-	4. Баг з відображенням Холду на різних ерканах
-
-3. Функціонал спешал абілок (ефекти), можливо ще апгрейди ватаги (треба глянути)
