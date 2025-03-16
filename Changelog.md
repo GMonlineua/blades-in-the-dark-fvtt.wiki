@@ -133,3 +133,21 @@ Create wiki with changelog, roadmap and data structure
 * Claims map in Crew Type
 * Claims map in Crew sheet
 * Claims add, move, delete, replace
+
+## Beta Version 0.7
+
+* Fix clocks in faction sheet
+* Roll button in sheet header
+* Fix claims map / prison claims map check function
+
+### Compendiums
+
+* Add all crew's types
+* Add all claims
+* Add all prison claims
+
+### Prison claims map
+
+* Add prison claims map in crew sheet
+* Add 'load default' button
+* Interact with the prison map as if it were a common claims map
