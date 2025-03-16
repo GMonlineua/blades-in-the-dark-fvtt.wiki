@@ -11,6 +11,7 @@
 # Future versions
 
 * Rolls update (long-term projects, summary, traumas)
-* Synchronize faction statuses
+* Faction dashboard
 * Sheet settings (action max, bonuses, etc)
 * Effects (abilities and upgrades)
+* Synchronize faction statuses
