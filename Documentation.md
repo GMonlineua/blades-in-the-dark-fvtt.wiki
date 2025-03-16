@@ -14,12 +14,13 @@
 
 * Scoundrels
 * Factions (enemies and allies)
+* NPCs (contacts)
 * Clocks (long-term projects)
 * Crew Type (only one)
 * Crew Abilities
 * Claims
+* Prison claims
 * Cohorts
-* NPCs
 * Upgrades
 
 ### Faction
@@ -52,6 +53,7 @@ As Playbook, but for Crews.
 * NPCs
 * Crew Abilities
 * Claims
+* Prison claims
 * Cohorts
 * Upgrade
 
