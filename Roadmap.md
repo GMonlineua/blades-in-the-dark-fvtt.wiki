@@ -16,6 +16,7 @@
 
 # Future versions
 
+* Update templates with new Handlebars helpers (foundry && build-in)
 * Rolls update (long-term projects, summary, traumas)
 * Faction dashboard
 * Effects (abilities and upgrades)
