@@ -5,10 +5,12 @@
 ### Scoundrel
 
 * Link to Crew (only one)
+* NPCs
+* Clocks
 * Playbook (only one)
 * Scoundrel abilities
-* NPCs
 * Tools
+* Cohorts
 
 ### Crew
 
@@ -27,7 +29,7 @@
 
 * Clocks (as goals)
 * Factions (enemies and allies)
-* NPCs
+* NPCs (Members)
 * Claims
 
 ### NPC
@@ -53,7 +55,6 @@ As Playbook, but for Crews.
 * NPCs
 * Crew Abilities
 * Claims
-* Prison claims
 * Cohorts
 * Upgrade
 
@@ -68,6 +69,10 @@ As Playbook, but for Crews.
 ### Claim
 
 Item on the claim map, can also be added to the faction's turf
+
+### Prison claim
+
+Item on the prison claim map
 
 ### Cohort
 
