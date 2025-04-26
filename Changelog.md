@@ -1,61 +1,97 @@
 # Changelog
 
-## Alpha Version 0.1
+## Beta Version 0.8
+* Update Ukrainian translation
+* Updated lang file logic
+* Added a window listing all actors for import, replacing individual confirmations.
+* Added uses tracking for abilities and upgrades
+* Roll's fixes:
+  * Check maximum stress from sheet data, automatically add stress, and indicate when trauma is gained.
+  * Added a warning when Push Yourself for dice and Devil's Bargain are used in the same roll.
+  * Show Effect/Position when rolling Gather Information.
 
-First official version
+### Sheets
+* Added Clocks to the Scoundrel sheet
+* Added Cohort tracking to the Scoundrel sheet
+* Show level of life on the Scoundrel's sheet
+* Hid editing controls for documents (actors or items) in locked compendiums.
+* Added settings to Actors
 
-## Beta Version 0.2
+### Claim map
+* Updated data structure (store rows/columns in actor data, claim type)
+* Added default names localization (Lair, Prison, Turf)
+* Added up/down arrows to the map
+* Added a button for creating Claims on the Crew sheet
 
-* Rollable tier (crew)
-* Cohorts as item in crew sheet and crew type
-* Contacts coma in crew sheet
-* Change crew header grid and add ability to set a profile picture
-* Contacts: choose type, not input. Description > Summary
-* Margin between rows in links
-* Show secrets only for owner and GM
-* Update hunting grounds
-* Show in chat portraits, not tokens
-* Fix number of xp and stress boxes
+### Compendiums
+* Added Factions to the compendium
+* Added custom compendium banners
+* Added uses to Abilities in the compendium
+* Fixed bandoliers
+* Fixed default items: classified the 2nd pistol as common, Spirit Bane charm as special, and added electroplasm vials for the Whisper.
 
-### Rolls
+## Beta Version 0.7
 
-* Fix gather information roll logic
-* Add effect to fortune and action roll
-* Auto add stress after pushing
+* Fix clocks in faction sheet
+* Roll button in sheet header
+* Fix claims map / prison claims map check function
 
-### Claims
+### Compendiums
 
-* Claims as item in crew sheet
-* Claims as link in crew type sheet
+* Add all crew's types
+* Add all claims
+* Add all prison claims
 
-## Beta Version 0.3
+### Prison claims map
 
-* Update contacts
-* Description length
-* Upgrading outdated functions
+* Add prison claims map in crew sheet
+* Add 'load default' button
+* Interact with the prison map as if it were a common claims map
 
-#### Data Model
+## Beta Version 0.6
 
-* Change faction and npc template to data model for easier future support
+* Change push yourself for effect to "push for effect"
+* Ability to roll vice without actor
+* Show tier in factions list
+* Auto scale text area height in faction sheet
+* Remove text from header button in clock sheet
+* Get info for linked actors when open sheets
+* Goals clocks in faction and crew sheet
+* Add Ukrainian translation
 
-### Factions
+### Claims map
 
-* Tier
-* Hold
-* Status
-* Goals
-* Lair or HQ
-* Notable Assets
-* Quirks
-* Turf (Claims)
-* NPCs (items or actors)
-* Allies (only input)
-* Enemies (only input)
-* Situation
+* Claims map in Crew Type
+* Claims map in Crew sheet
+* Claims add, move, delete, replace
 
-#### Limited sheet
+## Beta Version 0.5
 
-* Checkbox for each value. If you mark it value will be visible for players with limited access to this sheet.
+* Get needed info from uuid instead of copy it from container (for example when add Playbook to Scoundrel)
+* Check if user have editing permission when adding links
+* Resolve links to actors in compendium
+* Fix name of new items
+* Get dice when roll tier or cohort
+* Special and common upgrades
+* Fix hold
+
+### Clocks
+
+* Create actor data model
+* Create sheet template
+* Change image depends on clock progress
+* Link token to image
+
+### Links to actors
+
+* Updated the function of adding links to actors
+* **Crew:** Scoundrels as members, Factions as enemies and allies, Clocks as long-term projects
+* **Faction:** Factions as enemies and allies, Clocks as long-term projects
+
+### Cohorts
+
+* Update ui/ux
+* Roll dice
 
 ## Beta Version 0.4
 
@@ -89,65 +125,59 @@ Create wiki with changelog, roadmap and data structure
 * Update template
 * Checkbox for items with 0 load
 
-## Beta Version 0.5
+## Beta Version 0.3
 
-* Get needed info from uuid instead of copy it from container (for example when add Playbook to Scoundrel)
-* Check if user have editing permission when adding links
-* Resolve links to actors in compendium
-* Fix name of new items
-* Get dice when roll tier or cohort
-* Special and common upgrades
-* Fix hold
+* Update contacts
+* Description length
+* Upgrading outdated functions
 
-### Clocks
+#### Data Model
 
-* Create actor data model
-* Create sheet template
-* Change image depends on clock progress
-* Link token to image
+* Change faction and npc template to data model for easier future support
 
-### Links to actors
+### Factions
 
-* Updated the function of adding links to actors
-* **Crew:** Scoundrels as members, Factions as enemies and allies, Clocks as long-term projects
-* **Faction:** Factions as enemies and allies, Clocks as long-term projects
+* Tier
+* Hold
+* Status
+* Goals
+* Lair or HQ
+* Notable Assets
+* Quirks
+* Turf (Claims)
+* NPCs (items or actors)
+* Allies (only input)
+* Enemies (only input)
+* Situation
 
-### Cohorts
+#### Limited sheet
 
-* Update ui/ux
-* Roll dice
+* Checkbox for each value. If you mark it value will be visible for players with limited access to this sheet.
 
-## Beta Version 0.6
+## Beta Version 0.2
 
-* Change push yourself for effect to "push for effect"
-* Ability to roll vice without actor
-* Show tier in factions list
-* Auto scale text area height in faction sheet
-* Remove text from header button in clock sheet
-* Get info for linked actors when open sheets
-* Goals clocks in faction and crew sheet
-* Add Ukrainian translation
+* Rollable tier (crew)
+* Cohorts as item in crew sheet and crew type
+* Contacts coma in crew sheet
+* Change crew header grid and add ability to set a profile picture
+* Contacts: choose type, not input. Description > Summary
+* Margin between rows in links
+* Show secrets only for owner and GM
+* Update hunting grounds
+* Show in chat portraits, not tokens
+* Fix number of xp and stress boxes
 
-### Claims map
+### Rolls
 
-* Claims map in Crew Type
-* Claims map in Crew sheet
-* Claims add, move, delete, replace
+* Fix gather information roll logic
+* Add effect to fortune and action roll
+* Auto add stress after pushing
 
-## Beta Version 0.7
+### Claims
 
-* Fix clocks in faction sheet
-* Roll button in sheet header
-* Fix claims map / prison claims map check function
+* Claims as item in crew sheet
+* Claims as link in crew type sheet
 
-### Compendiums
+## Alpha Version 0.1
 
-* Add all crew's types
-* Add all claims
-* Add all prison claims
-
-### Prison claims map
-
-* Add prison claims map in crew sheet
-* Add 'load default' button
-* Interact with the prison map as if it were a common claims map
+First official version
