@@ -2,8 +2,6 @@
 
 - Sort linked items
 - Updating linked items' name procedure for containers
-- Additional checks for maximums and values
-- Update templates with new Handlebars helpers (foundry && build-in)
 - Compatibility with Foundry V13
 - Update rolls
   - Use class instead of functions
