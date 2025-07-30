@@ -1,5 +1,14 @@
 # Changelog
 
+## Beta Version 0.9
+* Compatibility with Foundry V13
+* Update linked items' name in containers
+* Update rolls
+  * Refactor with using class instead of function
+  * Hide push for resist
+  * Propose count harm when roll
+  * Roll summary
+
 ## Beta Version 0.8
 * Update Ukrainian translation
 * Updated lang file logic
