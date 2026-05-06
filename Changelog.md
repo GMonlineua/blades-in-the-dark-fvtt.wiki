@@ -8,6 +8,8 @@
   * Hide push for resist
   * Propose count harm when roll
   * Roll summary
+* Add Ukrainian translation
+* Handle using alias / real name for Scoundrels and NPCs 
 
 ## Beta Version 0.8
 * Update Ukrainian translation
