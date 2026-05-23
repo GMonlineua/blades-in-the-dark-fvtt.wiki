@@ -10,6 +10,9 @@
   * Roll summary
 * Add Ukrainian translation
 * Handle using alias / real name for Scoundrels and NPCs 
+* Increase crew sheet width for better UI
+* Update file structure and remove unnecessary files
+* Merge faction relationships functions into one
 
 ## Beta Version 0.8
 * Update Ukrainian translation
